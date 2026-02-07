@@ -22,10 +22,15 @@ A sleek native macOS remote control for Apple TV, built with SwiftUI and powered
 1. Download the latest release from the [Releases](../../releases) page
 2. Move `Mac Potato.app` to your Applications folder
 3. Launch the app
+   
   a. Try to open it like normal
+
   b. Go to Settings>Privacy & Security
+
   c. Scroll to the bottom
+
   d. Press "Open Anyway"
+
 
 ### Building from Source
 
